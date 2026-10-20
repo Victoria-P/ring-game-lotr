@@ -34,13 +34,7 @@ Embark on a magical adventure, test your luck, and discover which number destiny
 
 ### Play Online
 
-The game can be published using GitHub Pages.
-
-Once GitHub Pages is configured, your game URL will follow this format:
-
-`https://victoria-p.github.io/REPOSITORY-NAME/`
-
-Replace `REPOSITORY-NAME` with the actual name of your GitHub repository.
+[https://victoria-p.github.io/ring-game-lotr]
 
 ## 🛠️ Technologies Used
 
