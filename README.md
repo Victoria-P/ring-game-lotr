@@ -49,14 +49,6 @@ Replace `REPOSITORY-NAME` with the actual name of your GitHub repository.
 - JavaScript
 - CSS Animations
 
-## 📂 Project Structure
-
-```text
-ringgame/
-├── index.html
-└── README.md
-```
-
 ## 🧝 The Universe
 
 This project is inspired by J. R. R. Tolkien's works and the world of _The Lord of the Rings_.
